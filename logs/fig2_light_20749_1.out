@@ -1,0 +1,595 @@
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/completep/depth32_lr0.03125_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/completep/depth32_lr0.0078125_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/completep/depth32_lr0.001953125_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/alpha_05/depth32_lr0.0625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/alpha_05/depth32_lr0.015625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/alpha_05/depth32_lr0.00390625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/alpha_05/depth32_lr0.0009765625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/mup/depth32_lr0.0625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/mup/depth32_lr0.015625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/mup/depth32_lr0.00390625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/mup/depth32_lr0.0009765625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/mup/depth32_lr0.000244140625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/completep/depth16_lr0.03125_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/completep/depth16_lr0.0078125_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/completep/depth16_lr0.001953125_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/alpha_05/depth16_lr0.0625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/alpha_05/depth16_lr0.015625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/alpha_05/depth16_lr0.00390625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/alpha_05/depth16_lr0.0009765625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/mup/depth16_lr0.03125_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/mup/depth16_lr0.0078125_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/mup/depth16_lr0.001953125_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/mup/depth16_lr0.00048828125_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/completep/depth8_lr0.0625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/completep/depth8_lr0.015625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/completep/depth8_lr0.00390625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/completep/depth8_lr0.0009765625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/alpha_05/depth8_lr0.03125_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/alpha_05/depth8_lr0.0078125_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/alpha_05/depth8_lr0.001953125_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/mup/depth8_lr0.0625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/mup/depth8_lr0.015625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/mup/depth8_lr0.00390625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/mup/depth8_lr0.0009765625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/completep/depth4_lr0.03125_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/completep/depth4_lr0.0078125_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/completep/depth4_lr0.001953125_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/alpha_05/depth4_lr0.0625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/alpha_05/depth4_lr0.015625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/alpha_05/depth4_lr0.00390625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/alpha_05/depth4_lr0.0009765625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/mup/depth4_lr0.03125_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/mup/depth4_lr0.0078125_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/mup/depth4_lr0.001953125_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/completep/depth2_lr0.0625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/completep/depth2_lr0.015625_seed1
+[Worker 1] Skipping completed run: results/fig2_slimpajama_300m/completep/depth2_lr0.00390625_seed1
+[Worker 1] Launching: Depth=2, Mode=completep, LR=0.0009765625
+[Worker 1] Resuming from checkpoint in results/fig2_slimpajama_300m/completep/depth2_lr0.0009765625_seed1
+Overriding: dataset = slimpajama_300m
+Overriding: sequential_data = True
+Overriding: out_dir = results/fig2_slimpajama_300m/completep/depth2_lr0.0009765625_seed1
+Overriding: n_layer = 2
+Overriding: n_head = 4
+Overriding: n_embd = 256
+Overriding: block_size = 2048
+Overriding: batch_size = 8
+Overriding: gradient_accumulation_steps = 16
+Overriding: max_iters = 1145
+Overriding: lr_decay_iters = 1145
+Overriding: warmup_iters = 115
+Overriding: learning_rate = 0.0009765625
+Overriding: min_lr = 0.0
+Overriding: weight_decay = 0.0
+Overriding: adam_eps = 1e-16
+Overriding: decay_lr = True
+Overriding: bias = False
+Overriding: dropout = 0.0
+Overriding: beta1 = 0.9
+Overriding: beta2 = 0.95
+Overriding: grad_clip = 1.0
+Overriding: mup_enabled = True
+Overriding: depth_alpha_enabled = True
+Overriding: depth_alpha_exp = 1.0
+Overriding: depth_multiplier = 1.0
+Overriding: mup_width_multiplier = 1.0
+Overriding: mup_input_alpha = 1.0
+Overriding: mup_output_alpha = 1.0
+Overriding: init_std = 0.02
+Overriding: dtype = bfloat16
+Overriding: compile = True
+Overriding: csv_log = True
+Overriding: always_save_checkpoint = False
+Overriding: never_save_checkpoint = False
+Overriding: ckpt_interval = 250
+Overriding: eval_interval = 1145
+Overriding: eval_iters = 100
+Overriding: log_interval = 100
+Overriding: gpu_peak_flops = 125000000000000.0
+Overriding: seed = 1
+Overriding: device = cuda
+Overriding: use_grad_checkpointing = False
+Overriding: init_from = resume
+tokens per iteration will be: 262,144
+Resuming training from results/fig2_slimpajama_300m/completep/depth2_lr0.0009765625_seed1
+number of parameters: 14.45M
+using fused AdamW: True
+compiling the model... (takes a ~minute)
+iter 800: loss 5.4113, time 809.85ms, mfu 25.71%
+iter 900: loss 5.3880, time 809.42ms, mfu 25.71%
+Checkpoint successfully written to results/fig2_slimpajama_300m/completep/depth2_lr0.0009765625_seed1/ckpt.pt at step 1000.
+iter 1000: loss 5.8204, time 1170.43ms, mfu 24.92%
+iter 1100: loss 3.6836, time 809.84ms, mfu 25.00%
+step 1145: train loss 5.2322, val loss 5.2526
+[Worker 1] Completed: results/fig2_slimpajama_300m/completep/depth2_lr0.0009765625_seed1
+[Worker 1] Launching: Depth=2, Mode=alpha_05, LR=0.03125
+Overriding: dataset = slimpajama_300m
+Overriding: sequential_data = True
+Overriding: out_dir = results/fig2_slimpajama_300m/alpha_05/depth2_lr0.03125_seed1
+Overriding: n_layer = 2
+Overriding: n_head = 4
+Overriding: n_embd = 256
+Overriding: block_size = 2048
+Overriding: batch_size = 8
+Overriding: gradient_accumulation_steps = 16
+Overriding: max_iters = 1145
+Overriding: lr_decay_iters = 1145
+Overriding: warmup_iters = 115
+Overriding: learning_rate = 0.03125
+Overriding: min_lr = 0.0
+Overriding: weight_decay = 0.0
+Overriding: adam_eps = 1e-16
+Overriding: decay_lr = True
+Overriding: bias = False
+Overriding: dropout = 0.0
+Overriding: beta1 = 0.9
+Overriding: beta2 = 0.95
+Overriding: grad_clip = 1.0
+Overriding: mup_enabled = True
+Overriding: depth_alpha_enabled = True
+Overriding: depth_alpha_exp = 0.5
+Overriding: depth_multiplier = 1.0
+Overriding: mup_width_multiplier = 1.0
+Overriding: mup_input_alpha = 1.0
+Overriding: mup_output_alpha = 1.0
+Overriding: init_std = 0.02
+Overriding: dtype = bfloat16
+Overriding: compile = True
+Overriding: csv_log = True
+Overriding: always_save_checkpoint = False
+Overriding: never_save_checkpoint = False
+Overriding: ckpt_interval = 250
+Overriding: eval_interval = 1145
+Overriding: eval_iters = 100
+Overriding: log_interval = 100
+Overriding: gpu_peak_flops = 125000000000000.0
+Overriding: seed = 1
+Overriding: device = cuda
+Overriding: use_grad_checkpointing = False
+Overriding: init_from = scratch
+tokens per iteration will be: 262,144
+Initializing a new model from scratch
+defaulting to vocab_size of GPT-2 to 50304 (50257 rounded up for efficiency)
+number of parameters: 14.45M
+using fused AdamW: True
+compiling the model... (takes a ~minute)
+step 0: train loss 10.8726, val loss 10.8719
+iter 0: loss 10.8228, time 5971.59ms, mfu -100.00%
+iter 100: loss 7.3217, time 808.63ms, mfu 25.75%
+iter 200: loss 6.9664, time 808.36ms, mfu 25.75%
+Checkpoint successfully written to results/fig2_slimpajama_300m/alpha_05/depth2_lr0.03125_seed1/ckpt.pt at step 250.
+iter 300: loss 6.8968, time 808.33ms, mfu 25.75%
+iter 400: loss 6.6600, time 808.66ms, mfu 25.75%
+Checkpoint successfully written to results/fig2_slimpajama_300m/alpha_05/depth2_lr0.03125_seed1/ckpt.pt at step 500.
+iter 500: loss 5.5524, time 1184.32ms, mfu 24.94%
+iter 600: loss 6.1931, time 808.37ms, mfu 25.02%
+iter 700: loss 6.2764, time 808.55ms, mfu 25.09%
+Checkpoint successfully written to results/fig2_slimpajama_300m/alpha_05/depth2_lr0.03125_seed1/ckpt.pt at step 750.
+iter 800: loss 5.9571, time 808.40ms, mfu 25.16%
+iter 900: loss 6.0282, time 808.50ms, mfu 25.22%
+Checkpoint successfully written to results/fig2_slimpajama_300m/alpha_05/depth2_lr0.03125_seed1/ckpt.pt at step 1000.
+iter 1000: loss 6.4225, time 1166.49ms, mfu 24.48%
+iter 1100: loss 4.0957, time 808.27ms, mfu 24.61%
+step 1145: train loss 5.7479, val loss 5.7710
+[Worker 1] Completed: results/fig2_slimpajama_300m/alpha_05/depth2_lr0.03125_seed1
+[Worker 1] Launching: Depth=2, Mode=alpha_05, LR=0.0078125
+Overriding: dataset = slimpajama_300m
+Overriding: sequential_data = True
+Overriding: out_dir = results/fig2_slimpajama_300m/alpha_05/depth2_lr0.0078125_seed1
+Overriding: n_layer = 2
+Overriding: n_head = 4
+Overriding: n_embd = 256
+Overriding: block_size = 2048
+Overriding: batch_size = 8
+Overriding: gradient_accumulation_steps = 16
+Overriding: max_iters = 1145
+Overriding: lr_decay_iters = 1145
+Overriding: warmup_iters = 115
+Overriding: learning_rate = 0.0078125
+Overriding: min_lr = 0.0
+Overriding: weight_decay = 0.0
+Overriding: adam_eps = 1e-16
+Overriding: decay_lr = True
+Overriding: bias = False
+Overriding: dropout = 0.0
+Overriding: beta1 = 0.9
+Overriding: beta2 = 0.95
+Overriding: grad_clip = 1.0
+Overriding: mup_enabled = True
+Overriding: depth_alpha_enabled = True
+Overriding: depth_alpha_exp = 0.5
+Overriding: depth_multiplier = 1.0
+Overriding: mup_width_multiplier = 1.0
+Overriding: mup_input_alpha = 1.0
+Overriding: mup_output_alpha = 1.0
+Overriding: init_std = 0.02
+Overriding: dtype = bfloat16
+Overriding: compile = True
+Overriding: csv_log = True
+Overriding: always_save_checkpoint = False
+Overriding: never_save_checkpoint = False
+Overriding: ckpt_interval = 250
+Overriding: eval_interval = 1145
+Overriding: eval_iters = 100
+Overriding: log_interval = 100
+Overriding: gpu_peak_flops = 125000000000000.0
+Overriding: seed = 1
+Overriding: device = cuda
+Overriding: use_grad_checkpointing = False
+Overriding: init_from = scratch
+tokens per iteration will be: 262,144
+Initializing a new model from scratch
+defaulting to vocab_size of GPT-2 to 50304 (50257 rounded up for efficiency)
+number of parameters: 14.45M
+using fused AdamW: True
+compiling the model... (takes a ~minute)
+step 0: train loss 10.8726, val loss 10.8719
+iter 0: loss 10.8228, time 6415.59ms, mfu -100.00%
+iter 100: loss 6.9244, time 808.41ms, mfu 25.76%
+iter 200: loss 6.6748, time 808.33ms, mfu 25.76%
+Checkpoint successfully written to results/fig2_slimpajama_300m/alpha_05/depth2_lr0.0078125_seed1/ckpt.pt at step 250.
+iter 300: loss 6.5783, time 808.26ms, mfu 25.76%
+iter 400: loss 6.3277, time 808.53ms, mfu 25.76%
+Checkpoint successfully written to results/fig2_slimpajama_300m/alpha_05/depth2_lr0.0078125_seed1/ckpt.pt at step 500.
+iter 500: loss 5.2614, time 1167.89ms, mfu 24.97%
+iter 600: loss 5.9128, time 808.45ms, mfu 25.05%
+iter 700: loss 5.9946, time 808.36ms, mfu 25.12%
+Checkpoint successfully written to results/fig2_slimpajama_300m/alpha_05/depth2_lr0.0078125_seed1/ckpt.pt at step 750.
+iter 800: loss 5.6509, time 808.41ms, mfu 25.18%
+iter 900: loss 5.6667, time 808.29ms, mfu 25.24%
+Checkpoint successfully written to results/fig2_slimpajama_300m/alpha_05/depth2_lr0.0078125_seed1/ckpt.pt at step 1000.
+iter 1000: loss 6.0537, time 1165.47ms, mfu 24.50%
+iter 1100: loss 3.8468, time 808.45ms, mfu 24.63%
+step 1145: train loss 5.4372, val loss 5.4593
+[Worker 1] Completed: results/fig2_slimpajama_300m/alpha_05/depth2_lr0.0078125_seed1
+[Worker 1] Launching: Depth=2, Mode=alpha_05, LR=0.001953125
+Overriding: dataset = slimpajama_300m
+Overriding: sequential_data = True
+Overriding: out_dir = results/fig2_slimpajama_300m/alpha_05/depth2_lr0.001953125_seed1
+Overriding: n_layer = 2
+Overriding: n_head = 4
+Overriding: n_embd = 256
+Overriding: block_size = 2048
+Overriding: batch_size = 8
+Overriding: gradient_accumulation_steps = 16
+Overriding: max_iters = 1145
+Overriding: lr_decay_iters = 1145
+Overriding: warmup_iters = 115
+Overriding: learning_rate = 0.001953125
+Overriding: min_lr = 0.0
+Overriding: weight_decay = 0.0
+Overriding: adam_eps = 1e-16
+Overriding: decay_lr = True
+Overriding: bias = False
+Overriding: dropout = 0.0
+Overriding: beta1 = 0.9
+Overriding: beta2 = 0.95
+Overriding: grad_clip = 1.0
+Overriding: mup_enabled = True
+Overriding: depth_alpha_enabled = True
+Overriding: depth_alpha_exp = 0.5
+Overriding: depth_multiplier = 1.0
+Overriding: mup_width_multiplier = 1.0
+Overriding: mup_input_alpha = 1.0
+Overriding: mup_output_alpha = 1.0
+Overriding: init_std = 0.02
+Overriding: dtype = bfloat16
+Overriding: compile = True
+Overriding: csv_log = True
+Overriding: always_save_checkpoint = False
+Overriding: never_save_checkpoint = False
+Overriding: ckpt_interval = 250
+Overriding: eval_interval = 1145
+Overriding: eval_iters = 100
+Overriding: log_interval = 100
+Overriding: gpu_peak_flops = 125000000000000.0
+Overriding: seed = 1
+Overriding: device = cuda
+Overriding: use_grad_checkpointing = False
+Overriding: init_from = scratch
+tokens per iteration will be: 262,144
+Initializing a new model from scratch
+defaulting to vocab_size of GPT-2 to 50304 (50257 rounded up for efficiency)
+number of parameters: 14.45M
+using fused AdamW: True
+compiling the model... (takes a ~minute)
+step 0: train loss 10.8726, val loss 10.8719
+iter 0: loss 10.8228, time 6611.44ms, mfu -100.00%
+iter 100: loss 6.7126, time 820.74ms, mfu 25.37%
+iter 200: loss 6.3080, time 808.40ms, mfu 25.41%
+Checkpoint successfully written to results/fig2_slimpajama_300m/alpha_05/depth2_lr0.001953125_seed1/ckpt.pt at step 250.
+iter 300: loss 6.2419, time 808.10ms, mfu 25.45%
+iter 400: loss 5.9227, time 808.29ms, mfu 25.48%
+Checkpoint successfully written to results/fig2_slimpajama_300m/alpha_05/depth2_lr0.001953125_seed1/ckpt.pt at step 500.
+iter 500: loss 4.9135, time 1175.60ms, mfu 24.70%
+iter 600: loss 5.4933, time 808.55ms, mfu 24.81%
+iter 700: loss 5.5691, time 808.27ms, mfu 24.90%
+Checkpoint successfully written to results/fig2_slimpajama_300m/alpha_05/depth2_lr0.001953125_seed1/ckpt.pt at step 750.
+iter 800: loss 5.2600, time 808.12ms, mfu 24.99%
+iter 900: loss 5.2357, time 808.32ms, mfu 25.07%
+Checkpoint successfully written to results/fig2_slimpajama_300m/alpha_05/depth2_lr0.001953125_seed1/ckpt.pt at step 1000.
+iter 1000: loss 5.6279, time 1161.41ms, mfu 24.35%
+iter 1100: loss 3.5134, time 808.40ms, mfu 24.49%
+step 1145: train loss 5.0427, val loss 5.0714
+[Worker 1] Completed: results/fig2_slimpajama_300m/alpha_05/depth2_lr0.001953125_seed1
+[Worker 1] Launching: Depth=2, Mode=mup, LR=0.0625
+Overriding: dataset = slimpajama_300m
+Overriding: sequential_data = True
+Overriding: out_dir = results/fig2_slimpajama_300m/mup/depth2_lr0.0625_seed1
+Overriding: n_layer = 2
+Overriding: n_head = 4
+Overriding: n_embd = 256
+Overriding: block_size = 2048
+Overriding: batch_size = 8
+Overriding: gradient_accumulation_steps = 16
+Overriding: max_iters = 1145
+Overriding: lr_decay_iters = 1145
+Overriding: warmup_iters = 115
+Overriding: learning_rate = 0.0625
+Overriding: min_lr = 0.0
+Overriding: weight_decay = 0.0
+Overriding: adam_eps = 1e-16
+Overriding: decay_lr = True
+Overriding: bias = False
+Overriding: dropout = 0.0
+Overriding: beta1 = 0.9
+Overriding: beta2 = 0.95
+Overriding: grad_clip = 1.0
+Overriding: mup_enabled = True
+Overriding: depth_alpha_enabled = False
+Overriding: depth_alpha_exp = 0.0
+Overriding: depth_multiplier = 1.0
+Overriding: mup_width_multiplier = 1.0
+Overriding: mup_input_alpha = 1.0
+Overriding: mup_output_alpha = 1.0
+Overriding: init_std = 0.02
+Overriding: dtype = bfloat16
+Overriding: compile = True
+Overriding: csv_log = True
+Overriding: always_save_checkpoint = False
+Overriding: never_save_checkpoint = False
+Overriding: ckpt_interval = 250
+Overriding: eval_interval = 1145
+Overriding: eval_iters = 100
+Overriding: log_interval = 100
+Overriding: gpu_peak_flops = 125000000000000.0
+Overriding: seed = 1
+Overriding: device = cuda
+Overriding: use_grad_checkpointing = False
+Overriding: init_from = scratch
+tokens per iteration will be: 262,144
+Initializing a new model from scratch
+defaulting to vocab_size of GPT-2 to 50304 (50257 rounded up for efficiency)
+number of parameters: 14.45M
+using fused AdamW: True
+compiling the model... (takes a ~minute)
+step 0: train loss 10.8726, val loss 10.8719
+iter 0: loss 10.8228, time 5886.45ms, mfu -100.00%
+iter 100: loss 7.2178, time 808.59ms, mfu 25.75%
+iter 200: loss 7.0982, time 808.53ms, mfu 25.75%
+Checkpoint successfully written to results/fig2_slimpajama_300m/mup/depth2_lr0.0625_seed1/ckpt.pt at step 250.
+iter 300: loss 7.0410, time 808.36ms, mfu 25.75%
+iter 400: loss 6.9103, time 808.54ms, mfu 25.75%
+Checkpoint successfully written to results/fig2_slimpajama_300m/mup/depth2_lr0.0625_seed1/ckpt.pt at step 500.
+iter 500: loss 5.8439, time 1145.62ms, mfu 25.00%
+iter 600: loss 6.6025, time 808.69ms, mfu 25.07%
+iter 700: loss 6.6389, time 808.65ms, mfu 25.14%
+Checkpoint successfully written to results/fig2_slimpajama_300m/mup/depth2_lr0.0625_seed1/ckpt.pt at step 750.
+iter 800: loss 6.3572, time 808.37ms, mfu 25.20%
+iter 900: loss 6.4666, time 808.60ms, mfu 25.26%
+Checkpoint successfully written to results/fig2_slimpajama_300m/mup/depth2_lr0.0625_seed1/ckpt.pt at step 1000.
+iter 1000: loss 6.9142, time 1154.24ms, mfu 24.54%
+iter 1100: loss 4.5872, time 808.54ms, mfu 24.66%
+step 1145: train loss 6.2385, val loss 6.2651
+[Worker 1] Completed: results/fig2_slimpajama_300m/mup/depth2_lr0.0625_seed1
+[Worker 1] Launching: Depth=2, Mode=mup, LR=0.015625
+Overriding: dataset = slimpajama_300m
+Overriding: sequential_data = True
+Overriding: out_dir = results/fig2_slimpajama_300m/mup/depth2_lr0.015625_seed1
+Overriding: n_layer = 2
+Overriding: n_head = 4
+Overriding: n_embd = 256
+Overriding: block_size = 2048
+Overriding: batch_size = 8
+Overriding: gradient_accumulation_steps = 16
+Overriding: max_iters = 1145
+Overriding: lr_decay_iters = 1145
+Overriding: warmup_iters = 115
+Overriding: learning_rate = 0.015625
+Overriding: min_lr = 0.0
+Overriding: weight_decay = 0.0
+Overriding: adam_eps = 1e-16
+Overriding: decay_lr = True
+Overriding: bias = False
+Overriding: dropout = 0.0
+Overriding: beta1 = 0.9
+Overriding: beta2 = 0.95
+Overriding: grad_clip = 1.0
+Overriding: mup_enabled = True
+Overriding: depth_alpha_enabled = False
+Overriding: depth_alpha_exp = 0.0
+Overriding: depth_multiplier = 1.0
+Overriding: mup_width_multiplier = 1.0
+Overriding: mup_input_alpha = 1.0
+Overriding: mup_output_alpha = 1.0
+Overriding: init_std = 0.02
+Overriding: dtype = bfloat16
+Overriding: compile = True
+Overriding: csv_log = True
+Overriding: always_save_checkpoint = False
+Overriding: never_save_checkpoint = False
+Overriding: ckpt_interval = 250
+Overriding: eval_interval = 1145
+Overriding: eval_iters = 100
+Overriding: log_interval = 100
+Overriding: gpu_peak_flops = 125000000000000.0
+Overriding: seed = 1
+Overriding: device = cuda
+Overriding: use_grad_checkpointing = False
+Overriding: init_from = scratch
+tokens per iteration will be: 262,144
+Initializing a new model from scratch
+defaulting to vocab_size of GPT-2 to 50304 (50257 rounded up for efficiency)
+number of parameters: 14.45M
+using fused AdamW: True
+compiling the model... (takes a ~minute)
+step 0: train loss 10.8726, val loss 10.8719
+iter 0: loss 10.8228, time 5991.19ms, mfu -100.00%
+iter 100: loss 7.1444, time 808.31ms, mfu 25.76%
+iter 200: loss 6.8790, time 808.30ms, mfu 25.76%
+Checkpoint successfully written to results/fig2_slimpajama_300m/mup/depth2_lr0.015625_seed1/ckpt.pt at step 250.
+iter 300: loss 6.7371, time 808.16ms, mfu 25.76%
+iter 400: loss 6.4848, time 808.44ms, mfu 25.76%
+Checkpoint successfully written to results/fig2_slimpajama_300m/mup/depth2_lr0.015625_seed1/ckpt.pt at step 500.
+iter 500: loss 5.3841, time 1144.28ms, mfu 25.01%
+iter 600: loss 6.0334, time 808.39ms, mfu 25.08%
+iter 700: loss 6.1059, time 808.46ms, mfu 25.15%
+Checkpoint successfully written to results/fig2_slimpajama_300m/mup/depth2_lr0.015625_seed1/ckpt.pt at step 750.
+iter 800: loss 5.7831, time 808.36ms, mfu 25.21%
+iter 900: loss 5.8211, time 808.42ms, mfu 25.26%
+Checkpoint successfully written to results/fig2_slimpajama_300m/mup/depth2_lr0.015625_seed1/ckpt.pt at step 1000.
+iter 1000: loss 6.2050, time 1220.65ms, mfu 24.44%
+iter 1100: loss 3.9591, time 808.45ms, mfu 24.58%
+step 1145: train loss 5.5627, val loss 5.5844
+[Worker 1] Completed: results/fig2_slimpajama_300m/mup/depth2_lr0.015625_seed1
+[Worker 1] Launching: Depth=2, Mode=mup, LR=0.00390625
+Overriding: dataset = slimpajama_300m
+Overriding: sequential_data = True
+Overriding: out_dir = results/fig2_slimpajama_300m/mup/depth2_lr0.00390625_seed1
+Overriding: n_layer = 2
+Overriding: n_head = 4
+Overriding: n_embd = 256
+Overriding: block_size = 2048
+Overriding: batch_size = 8
+Overriding: gradient_accumulation_steps = 16
+Overriding: max_iters = 1145
+Overriding: lr_decay_iters = 1145
+Overriding: warmup_iters = 115
+Overriding: learning_rate = 0.00390625
+Overriding: min_lr = 0.0
+Overriding: weight_decay = 0.0
+Overriding: adam_eps = 1e-16
+Overriding: decay_lr = True
+Overriding: bias = False
+Overriding: dropout = 0.0
+Overriding: beta1 = 0.9
+Overriding: beta2 = 0.95
+Overriding: grad_clip = 1.0
+Overriding: mup_enabled = True
+Overriding: depth_alpha_enabled = False
+Overriding: depth_alpha_exp = 0.0
+Overriding: depth_multiplier = 1.0
+Overriding: mup_width_multiplier = 1.0
+Overriding: mup_input_alpha = 1.0
+Overriding: mup_output_alpha = 1.0
+Overriding: init_std = 0.02
+Overriding: dtype = bfloat16
+Overriding: compile = True
+Overriding: csv_log = True
+Overriding: always_save_checkpoint = False
+Overriding: never_save_checkpoint = False
+Overriding: ckpt_interval = 250
+Overriding: eval_interval = 1145
+Overriding: eval_iters = 100
+Overriding: log_interval = 100
+Overriding: gpu_peak_flops = 125000000000000.0
+Overriding: seed = 1
+Overriding: device = cuda
+Overriding: use_grad_checkpointing = False
+Overriding: init_from = scratch
+tokens per iteration will be: 262,144
+Initializing a new model from scratch
+defaulting to vocab_size of GPT-2 to 50304 (50257 rounded up for efficiency)
+number of parameters: 14.45M
+using fused AdamW: True
+compiling the model... (takes a ~minute)
+step 0: train loss 10.8726, val loss 10.8719
+iter 0: loss 10.8228, time 6098.10ms, mfu -100.00%
+iter 100: loss 6.7385, time 808.42ms, mfu 25.76%
+iter 200: loss 6.3678, time 808.39ms, mfu 25.76%
+Checkpoint successfully written to results/fig2_slimpajama_300m/mup/depth2_lr0.00390625_seed1/ckpt.pt at step 250.
+iter 300: loss 6.2699, time 808.39ms, mfu 25.76%
+iter 400: loss 5.9270, time 808.41ms, mfu 25.76%
+Checkpoint successfully written to results/fig2_slimpajama_300m/mup/depth2_lr0.00390625_seed1/ckpt.pt at step 500.
+iter 500: loss 4.9299, time 1192.70ms, mfu 24.93%
+iter 600: loss 5.5246, time 808.40ms, mfu 25.01%
+iter 700: loss 5.5899, time 808.49ms, mfu 25.09%
+Checkpoint successfully written to results/fig2_slimpajama_300m/mup/depth2_lr0.00390625_seed1/ckpt.pt at step 750.
+iter 800: loss 5.2664, time 808.25ms, mfu 25.15%
+iter 900: loss 5.2251, time 808.37ms, mfu 25.21%
+Checkpoint successfully written to results/fig2_slimpajama_300m/mup/depth2_lr0.00390625_seed1/ckpt.pt at step 1000.
+iter 1000: loss 5.6320, time 1159.57ms, mfu 24.49%
+iter 1100: loss 3.4831, time 808.26ms, mfu 24.62%
+step 1145: train loss 5.0139, val loss 5.0454
+[Worker 1] Completed: results/fig2_slimpajama_300m/mup/depth2_lr0.00390625_seed1
+[Worker 1] Launching: Depth=2, Mode=mup, LR=0.0009765625
+Overriding: dataset = slimpajama_300m
+Overriding: sequential_data = True
+Overriding: out_dir = results/fig2_slimpajama_300m/mup/depth2_lr0.0009765625_seed1
+Overriding: n_layer = 2
+Overriding: n_head = 4
+Overriding: n_embd = 256
+Overriding: block_size = 2048
+Overriding: batch_size = 8
+Overriding: gradient_accumulation_steps = 16
+Overriding: max_iters = 1145
+Overriding: lr_decay_iters = 1145
+Overriding: warmup_iters = 115
+Overriding: learning_rate = 0.0009765625
+Overriding: min_lr = 0.0
+Overriding: weight_decay = 0.0
+Overriding: adam_eps = 1e-16
+Overriding: decay_lr = True
+Overriding: bias = False
+Overriding: dropout = 0.0
+Overriding: beta1 = 0.9
+Overriding: beta2 = 0.95
+Overriding: grad_clip = 1.0
+Overriding: mup_enabled = True
+Overriding: depth_alpha_enabled = False
+Overriding: depth_alpha_exp = 0.0
+Overriding: depth_multiplier = 1.0
+Overriding: mup_width_multiplier = 1.0
+Overriding: mup_input_alpha = 1.0
+Overriding: mup_output_alpha = 1.0
+Overriding: init_std = 0.02
+Overriding: dtype = bfloat16
+Overriding: compile = True
+Overriding: csv_log = True
+Overriding: always_save_checkpoint = False
+Overriding: never_save_checkpoint = False
+Overriding: ckpt_interval = 250
+Overriding: eval_interval = 1145
+Overriding: eval_iters = 100
+Overriding: log_interval = 100
+Overriding: gpu_peak_flops = 125000000000000.0
+Overriding: seed = 1
+Overriding: device = cuda
+Overriding: use_grad_checkpointing = False
+Overriding: init_from = scratch
+tokens per iteration will be: 262,144
+Initializing a new model from scratch
+defaulting to vocab_size of GPT-2 to 50304 (50257 rounded up for efficiency)
+number of parameters: 14.45M
+using fused AdamW: True
+compiling the model... (takes a ~minute)
+step 0: train loss 10.8726, val loss 10.8719
+iter 0: loss 10.8228, time 5927.59ms, mfu -100.00%
+iter 100: loss 7.1018, time 808.58ms, mfu 25.75%
+iter 200: loss 6.4900, time 808.39ms, mfu 25.75%
+Checkpoint successfully written to results/fig2_slimpajama_300m/mup/depth2_lr0.0009765625_seed1/ckpt.pt at step 250.
+iter 300: loss 6.4041, time 808.30ms, mfu 25.75%
+iter 400: loss 6.1114, time 808.42ms, mfu 25.76%
+Checkpoint successfully written to results/fig2_slimpajama_300m/mup/depth2_lr0.0009765625_seed1/ckpt.pt at step 500.
+iter 500: loss 5.0559, time 1176.13ms, mfu 24.95%
+iter 600: loss 5.6524, time 808.38ms, mfu 25.03%
+iter 700: loss 5.7117, time 808.48ms, mfu 25.10%
+Checkpoint successfully written to results/fig2_slimpajama_300m/mup/depth2_lr0.0009765625_seed1/ckpt.pt at step 750.
+iter 800: loss 5.4103, time 808.40ms, mfu 25.17%
+iter 900: loss 5.3881, time 808.34ms, mfu 25.23%
+Checkpoint successfully written to results/fig2_slimpajama_300m/mup/depth2_lr0.0009765625_seed1/ckpt.pt at step 1000.
+iter 1000: loss 5.8202, time 1187.83ms, mfu 24.46%
+iter 1100: loss 3.6823, time 808.39ms, mfu 24.59%
+step 1145: train loss 5.2319, val loss 5.2523
+[Worker 1] Completed: results/fig2_slimpajama_300m/mup/depth2_lr0.0009765625_seed1
